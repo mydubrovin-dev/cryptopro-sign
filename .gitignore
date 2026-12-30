@@ -1,0 +1,20 @@
+# Generated signature files and archives
+*.sig
+*.sgn
+*.p7s
+*.p7m
+*.zip
+*.log
+# Certificate/key material and local secrets
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+*.p7b
+.env
+.env.*
+# Local configuration
+.vscode/
+.idea/
